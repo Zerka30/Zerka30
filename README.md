@@ -23,7 +23,7 @@
 <!--START_SECTION:activity-->
 1. 🎉 Merged PR [#1339](https://github.com/clastix/kamaji/pull/1339) in [clastix/kamaji](https://github.com/clastix/kamaji)
 2. 💪 Opened PR [#1452](https://github.com/gardener/etcd-druid/pull/1452) in [gardener/etcd-druid](https://github.com/gardener/etcd-druid)
-3. 💪 Opened PR [#1440](https://github.com/clastix/kamaji/pull/1440) in [clastix/kamaji](https://github.com/clastix/kamaji)
+3. 🎉 Merged PR [#1440](https://github.com/clastix/kamaji/pull/1440) in [clastix/kamaji](https://github.com/clastix/kamaji)
 <!--END_SECTION:activity-->
 
 
